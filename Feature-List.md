@@ -25,7 +25,6 @@ The following fields are required for creating a new product:
 5. Quantity: the number of items available for sale.
 
 6. Shipping: the shipping options available for the product.
-_____
 
 Viewing the product:
 The user should be able to view all the product listings available in the marketplace.
