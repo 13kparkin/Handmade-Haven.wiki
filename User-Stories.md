@@ -12,7 +12,7 @@ Acceptance Criteria:
 -The /products/:id page should display the product's name, image, price, description, and seller information.
 -The /products/:id page should allow me to add the product to my shopping cart.
 
-###Create Product 
+### Create Product 
 As a seller, I want to add a new product to the website.
 
 Description:
@@ -24,7 +24,7 @@ Acceptance Criteria:
 -I expect the form to validate the input and display error messages if any fields are missing or invalid.
 -Upon successful submission, I expect the new product to be added to the website and displayed on the /products page.
 
-###Update Product 
+### Update Product 
 As a seller, I want to edit an existing product on the website.
 
 Description:
@@ -36,7 +36,7 @@ Acceptance Criteria:
 -I expect the form to validate the input and display error messages if any fields are missing or invalid.
 -Upon successful submission, I expect the updated product to be displayed on the /products/:id page.
 
-###Delete Product 
+### Delete Product 
 As a seller, I want to delete an existing product from the website.
 
 Description:
