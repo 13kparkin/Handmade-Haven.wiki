@@ -8,7 +8,8 @@ Feature Description
 The Product Listings feature allows users to create, view, update and delete products for sale in the marketplace.
 
 Feature Requirements
-Create a new product listing
+Create a new product listing:
+
 The user should be able to create a new product listing by clicking on the "Add new product" button.
 
 The following fields are required for creating a new product:
