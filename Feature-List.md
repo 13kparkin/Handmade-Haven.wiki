@@ -1,14 +1,40 @@
 Example 
 
 MVP List
-FauxTwitterClone, a Twitter clone, is a website for users to share brief thoughts, engage in light discussion, post memes, and spread propaganda.
+Etsy Clone, This Etsy clone allows users to buy and sell products in a marketplace. Users can create, view, update and delete their product listings, add items to their shopping cart, leave comments and reviews for products, and search for products.
 
-1. New account creation, log in, log out, and guest/demo login
-Users can sign up, log in, and log out.
-Users can use a demo log in to try the site.
-Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
-Logged in users are directed to their profile page which displays their fauxtweets.
-Logged out users are directed to a page displaying several recent fauxtweets.
+1. Feature Name: Product Listings
+
+Feature Description
+The Product Listings feature allows users to create, view, update and delete products for sale in the marketplace.
+
+Feature Requirements
+Create a new product listing
+The user should be able to create a new product listing by clicking on the "Add new product" button.
+The following fields are required for creating a new product:
+Product Name: a short, descriptive name for the product.
+Product Description: a detailed description of the product.
+Category: the category that the product belongs to.
+Price: the price of the product.
+Quantity: the number of items available for sale.
+Shipping: the shipping options available for the product.
+
+The user should be able to view all the product listings available in the marketplace.
+Each product listing should display the following information:
+Product Name
+Product Image
+Product Price
+Product Quantity
+
+Update a product listing
+The user should be able to update a product listing by clicking on the "Edit" button.
+The user should be able to update any field for the product listing.
+
+The user should be able to delete a product listing by clicking on the "Delete" button.
+The user should be prompted to confirm the deletion before the product is permanently deleted.
+
+_______________________________________________________________________
+
 2. FauxTweets
 Logged in users can post fauxtweets.
 Logged in users can edit and delete their own fauxtweets.
