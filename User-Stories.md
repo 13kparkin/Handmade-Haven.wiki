@@ -1,4 +1,4 @@
-###View Listing 
+### View Listing 
 As a user, I want to view a list of available products on the website.
 
 Description:
