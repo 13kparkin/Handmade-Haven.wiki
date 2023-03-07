@@ -1,4 +1,4 @@
-### Shopping Cart
+# Shopping Cart
 
 As a user, I want to be able to add items to my cart and remove them.
 
