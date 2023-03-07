@@ -30,6 +30,7 @@ Each product listing should display the following information:
 2. Product Image
 3. Product Price
 4. Product Quantity
+5. comment/review
 
 Update a product listing:
 The user should be able to update a product listing by clicking on the "Edit" button.
