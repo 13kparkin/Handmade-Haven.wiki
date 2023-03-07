@@ -6,11 +6,11 @@ When I navigate to the /products page, I want to see a visually appealing and ea
 
 Acceptance Criteria:
 
--I expect the product listings to be displayed in a visually appealing and easy-to-read format.
--Each product should be displayed with its name, image, and price.
--I expect that clicking on a product will take me to the /products/:id page.
--The /products/:id page should display the product's name, image, price, description, and seller information.
--The /products/:id page should allow me to add the product to my shopping cart.
+- I expect the product listings to be displayed in a visually appealing and easy-to-read format.
+- Each product should be displayed with its name, image, and price.
+- I expect that clicking on a product will take me to the /products/:id page.
+- The /products/:id page should display the product's name, image, price, description, and seller information.
+- The /products/:id page should allow me to add the product to my shopping cart.
 
 ### Create Product 
 As a seller, I want to add a new product to the website.
@@ -20,9 +20,9 @@ When I navigate to the /products/new, I want to see a form with fields for the p
 
 Acceptance Criteria:
 
--I expect the /products/new page to have a form with fields for the product's name, description, image, price, and other details.
--I expect the form to validate the input and display error messages if any fields are missing or invalid.
--Upon successful submission, I expect the new product to be added to the website and displayed on the /products page.
+- I expect the /products/new page to have a form with fields for the product's name, description, image, price, and other details.
+- I expect the form to validate the input and display error messages if any fields are missing or invalid.
+- Upon successful submission, I expect the new product to be added to the website and displayed on the /products page.
 
 ### Update Product 
 As a seller, I want to edit an existing product on the website.
@@ -32,9 +32,9 @@ When I navigate to the /products/:id/edit, I want to see a form pre-populated wi
 
 Acceptance Criteria:
 
--I expect the /products/:id/edit page to display a form pre-populated with the current values for the selected product.
--I expect the form to validate the input and display error messages if any fields are missing or invalid.
--Upon successful submission, I expect the updated product to be displayed on the /products/:id page.
+- I expect the /products/:id/edit page to display a form pre-populated with the current values for the selected product.
+- I expect the form to validate the input and display error messages if any fields are missing or invalid.
+- Upon successful submission, I expect the updated product to be displayed on the /products/:id page.
 
 ### Delete Product 
 As a seller, I want to delete an existing product from the website.
@@ -44,8 +44,8 @@ When I navigate to the /products/:id page, I want to be able to click on a delet
 
 Acceptance Criteria:
 
--Clicking on the delete button should prompt me to confirm that I want to delete the product.
--Upon confirmation, I expect the product to be removed from the website and no longer displayed on the /products page.
+- Clicking on the delete button should prompt me to confirm that I want to delete the product.
+- Upon confirmation, I expect the product to be removed from the website and no longer displayed on the /products page.
 
 _______________________________________________________________________
 
