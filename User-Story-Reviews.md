@@ -32,7 +32,7 @@ as any user, I want to be able to see all reviews about a product as well as the
    
 
 
-### delete/update a review
+### delete/update a Review
 as a logged-in user, I would like to be able to remove or update reviews I have posted
 * I should be able to access an option to delete a review via a button on the entry of the item in my purchases page
 * I should be able to update the review in the same way
