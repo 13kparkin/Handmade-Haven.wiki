@@ -1,3 +1,4 @@
+```
 Table users {
   id int[PK]
   username string
@@ -39,5 +40,5 @@ Table shopping_cart {
   product_id int [ref: > products.id]
   user_id int [ref: > users.id]
 }
-
+```
 
