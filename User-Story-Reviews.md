@@ -18,9 +18,9 @@ Description: as a logged-in user, I would like to be able to view a purchases pa
 
 
 
-### view a products Reviews
+### view a products Reviews - Individual Products Page
 
-Description: as any user, I want to be able to see all reviews about a product as well as the reviews of the product's vendor. 
+Description: as any user, I want to be able to see all reviews about a product as well as the reviews of the product's vendor from that product's page. 
      
 * I should be able to see the vendor reviews by clicking a tab of the review section on the products page. 
 * I should be able to see the total number of reviews left for an item or vendor as well as the average rating of that item or vendor.
