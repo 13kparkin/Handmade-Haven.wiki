@@ -41,4 +41,5 @@ Table shopping_cart {
   user_id int [ref: > users.id]
 }
 ```
+![image](https://user-images.githubusercontent.com/101071625/223858081-3615ae40-863a-4b60-a24c-2d7aa71db8b4.png)
 
