@@ -95,7 +95,7 @@
   "description": "Lorem ipsum dolor sit amet",
   "seller": {
     "id": 1,
-    "name": "Example Seller",
+    "username": "Example-Seller",
     "email": "seller@example.com"
   }
 }
