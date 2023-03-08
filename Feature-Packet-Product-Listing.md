@@ -96,8 +96,7 @@
   "seller": {
     "id": 1,
     "name": "Example Seller",
-    "email": "seller@example.com",
-    "phone_number": "123-456-7890"
+    "email": "seller@example.com"
   }
 }
 ```
