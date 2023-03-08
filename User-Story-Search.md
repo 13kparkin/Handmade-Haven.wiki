@@ -14,7 +14,7 @@ Description: When I navigate to the home page, I want to see a display of all of
 
 * Clicking on a result should navigate the user to the product's listing page
 
-## Filters - Update 
+## Filters 
 
 Description: On the results page, I expect to be able to filter the results
 
