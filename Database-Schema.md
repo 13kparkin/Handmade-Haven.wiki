@@ -1,6 +1,43 @@
-Example
+Table users {
+  id int[PK]
+  username string
+  email string
+  password string
+}
 
-Picture of diagram goes here
+Table products {
+  id int[PK]
+  name string
+  description string
+  category string
+  price int
+  quantity int
+  created_at date
+  updated_at date
+  seller_id int [ref: > users.id]
+}
 
+Table product_images {
+  id int[PK]
+  url string
+  preview bool
+  product_id int [ref: > products.id]
+}
+
+Table reviews {
+  id int[PK]
+  user_id id [ref: > users.id]
+  product_id int [ref: > products.id]
+  comment string
+  stars int
+  created_at date
+  updated_at date
+}
+
+Table shopping_cart {
+  id int[PK]
+  product_id int [ref: > products.id]
+  user_id int [ref: > users.id]
+}
 
 
