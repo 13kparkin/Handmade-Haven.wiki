@@ -8,18 +8,6 @@
   - description (string)
   - seller information (obj)
 
-Table products {
-  id int[PK]
-  name string
-  description string
-  category string
-  price int
-  quantity int
-  created_at date
-  updated_at date
-  seller_id int [ref: > users.id]
-}
-
 
 ### Endpoints/Routes:
 - `GET /products`: Display a visually appealing and easy-to-read format list of available products with their name, image, and price.
