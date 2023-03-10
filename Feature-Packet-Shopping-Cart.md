@@ -8,4 +8,8 @@
 
 ## Endpoints/Routes
 
-* ```POST /users/:user_id/carts```
+### Require Auth/Logged in users
+* ```POST /users/:user_id/carts``` Add a listing to a cart
+* ```PUT /users/:user_id/carts``` Update a cart listing purchase quantity
+* ```DELETE /users/:user_id/carts``` Remove a listing from a cart
+* ```GET /users/:user_id/carts/:cart_id``` Get a user's cart
