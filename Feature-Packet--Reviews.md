@@ -5,6 +5,10 @@
 
 
 # api routes
+main Purchases page: 
+ * methods:
+    * GET, POST, UPDATE, DELETE
+* /user/purchases_and_Reviews
 
 
 # redux state shape
